@@ -26,7 +26,7 @@ class TunerManagerNames():
             self.tuner_desc = 'Tuner Description'
             self.tuner_example = 'Results Example'
             self.tuner_prompt_example = 'Prompt Example'
-            self.model_err3 = "Doesn't surpport this base model"
+            self.model_err3 = "Doesn't support this base model"
             self.model_err4 = \
                 f'Custom model does not exist. Please save{self.save_symbol} model first.'
             self.model_err5 = 'Model name not registered locally.'

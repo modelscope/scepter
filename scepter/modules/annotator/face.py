@@ -35,7 +35,7 @@ class FaceAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = image.copy()
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         # [dict_keys(['bbox', 'kps', 'det_score', 'landmark_3d_68', 'pose', 'landmark_2d_106', 'gender', 'age', 'embedding'])]
         faces = self.model.get(image)

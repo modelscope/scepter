@@ -72,7 +72,7 @@ class DWposeAnnotator(BaseAnnotator):
         elif isinstance(image, np.ndarray):
             image = image.copy()
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         input_image = HWC3(image[..., ::-1])
         return self.process(resize_image(input_image, self.resize_size),

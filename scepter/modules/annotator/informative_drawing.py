@@ -135,7 +135,7 @@ class InfoDrawContourAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif len(image.shape) == 4:
                 B, C, H, W = image.shape
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         elif isinstance(image, np.ndarray):
             image = torch.from_numpy(image.copy()).float()
             if len(image.shape) == 3:
@@ -144,9 +144,9 @@ class InfoDrawContourAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif len(image.shape) == 4:
                 B, C, H, W = image.shape
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         else:
-            raise "Unsurpport input image's type"
+            raise "Unsupported input image's type"
 
         image = image.float().div(255).to(we.device_id)
         contour_map = self.model(image)

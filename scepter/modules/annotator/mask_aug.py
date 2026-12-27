@@ -37,7 +37,7 @@ class MaskDrawAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif isinstance(mask, np.ndarray):
                 mask = mask.copy()
             else:
-                raise f'Unsurpport datatype{type(mask)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+                raise f'Unsupported datatype {type(mask)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         if image is not None:
             if isinstance(image, Image.Image):
@@ -47,7 +47,7 @@ class MaskDrawAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif isinstance(image, np.ndarray):
                 image = image.copy()
             else:
-                raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+                raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         mask_shape = mask.shape
         if task_type == 'mask_point':
@@ -167,7 +167,7 @@ class MaskAugAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(mask, np.ndarray):
             mask = mask.copy()
         else:
-            raise f'Unsurpport datatype{type(mask)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(mask)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
         return mask
 
     def get_mask_info(self, mask):
@@ -417,7 +417,7 @@ class MaskLayoutAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(mask, np.ndarray):
             mask = mask.copy()
         else:
-            raise f'Unsurpport datatype{type(mask)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(mask)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
         return mask
 
     def forward(self, mask=None, color=None, label=None, mask_cfg=None):

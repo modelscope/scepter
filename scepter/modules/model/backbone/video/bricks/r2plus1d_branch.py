@@ -30,7 +30,7 @@ class R2Plus1DBranch(BaseBranch):
         },
         'EXPANISION_RATIO': {
             'value': 2,
-            'description': 'expanision ratio for this branch!'
+            'description': 'expansion ratio for this branch!'
         },
         'BN_PARAMS': {
             'value':

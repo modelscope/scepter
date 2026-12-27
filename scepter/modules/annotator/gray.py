@@ -26,7 +26,7 @@ class GrayAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = image.copy()
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
         gray_map = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
         return gray_map[..., None].repeat(3, axis=2)
 

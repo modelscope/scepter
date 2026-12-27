@@ -210,7 +210,7 @@ class ESAMAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = image.copy()
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
         h, w = image.shape[:2]
         max_rate = max(float(w) / 1024.0, float(h) / 1024.0)
         w_ori = int(float(w) / max_rate)
@@ -326,7 +326,7 @@ class SAMAnnotatorDraw(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = image.copy()
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         if mask is not None:
             if isinstance(mask, Image.Image):
@@ -336,7 +336,7 @@ class SAMAnnotatorDraw(BaseAnnotator, metaclass=ABCMeta):
             elif isinstance(mask, np.ndarray):
                 mask = mask.copy()
             else:
-                raise f'Unsurpport datatype{type(mask)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+                raise f'Unsupported datatype {type(mask)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         if task_type == 'mask_point':
             scribble = mask.transpose(2, 1, 0)[0]

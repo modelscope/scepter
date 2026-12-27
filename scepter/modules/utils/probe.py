@@ -198,7 +198,7 @@ class ProbeData():
             else:
                 is_legal = False
             if not is_legal:
-                print('Unsurpport data type', data)
+                print('Unsupported data type', data)
                 assert is_legal
         self.view_distribute = view_distribute
         if isinstance(data, torch.Tensor):
@@ -327,7 +327,7 @@ class ProbeData():
         if isinstance(videos, list):
             for video in videos:
                 if isinstance(video, list):
-                    raise 'Only surpport one layer nested list.'
+                    raise 'Only supports one layer nested list.'
             return [
                 self.save_video(file_prefix + f'_{rank}_{idx}', v,
                                 video_postfix, fps)
@@ -395,7 +395,7 @@ class ProbeData():
         if isinstance(images, list):
             for image in images:
                 if isinstance(image, list):
-                    raise TypeError('Only surpport one layer nested list.')
+                    raise TypeError('Only supports one layer nested list.')
             return [
                 self.save_image(file_prefix + f'_{rank}_{idx}', v,
                                 image_postfix) for idx, v in enumerate(images)

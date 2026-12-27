@@ -307,7 +307,7 @@ class Flux(BaseModel):
                     cover_lora_keys.add(k)
                     cover_ori_keys.add(k)
                 else:
-                    print("unsurpport keys: ", k)
+                    print("unsupported keys: ", k)
         self.logger.info(f"merge_blackforest_lora loads lora'parameters lora-paras: \n"
                          f"cover-{len(cover_lora_keys)} vs total {len(lora_sd)} \n"
                          f"cover ori-{len(cover_ori_keys)} vs total {len(ori_sd)}")

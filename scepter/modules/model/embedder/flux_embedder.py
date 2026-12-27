@@ -17,7 +17,7 @@ class HFEmbedder(BaseEmbedder):
     para_dict = {
         'HF_MODEL_CLS': {
             'value': None,
-            'description': 'huggingface cls in transfomer'
+            'description': 'huggingface cls in transformer'
         },
         'MODEL_PATH': {
             'value': None,
@@ -25,7 +25,7 @@ class HFEmbedder(BaseEmbedder):
         },
         'HF_TOKENIZER_CLS': {
             'value': None,
-            'description': 'huggingface cls in transfomer'
+            'description': 'huggingface cls in transformer'
         },
         'TOKENIZER_PATH': {
             'value': None,

@@ -270,7 +270,7 @@ class DataObject(object):
                             ssconfig, self.batch_size, rank, seed)
                         subsamplers.append(subsampler)
                     else:
-                        # surpport register
+                        # support register
                         ssconfig.SEED = seed
                         ssconfig.BATCH_SIZE = self.batch_size
                         subsampler = SAMPLERS.build(ssconfig,

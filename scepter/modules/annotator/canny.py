@@ -29,7 +29,7 @@ class CannyAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = image.copy()
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
         assert len(image.shape) < 4
 
         if self.random_cfg is None:

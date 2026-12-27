@@ -127,7 +127,7 @@ class HedAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif len(image.shape) == 4:
                 B, C, H, W = image.shape
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         elif isinstance(image, np.ndarray):
             image = torch.from_numpy(image.copy()).float()
             if len(image.shape) == 3:
@@ -136,9 +136,9 @@ class HedAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif len(image.shape) == 4:
                 B, C, H, W = image.shape
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         else:
-            raise "Unsurpport input image's type"
+            raise "Unsupported input image's type"
         transform = torchvision.transforms.Resize(
             (H, W), interpolation=InterpolationMode.BILINEAR, antialias=True)
         edges = self.netNetwork(image.to(we.device_id))

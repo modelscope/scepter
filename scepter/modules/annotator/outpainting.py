@@ -52,7 +52,7 @@ class OutpaintingAnnotator(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = Image.fromarray(image.copy())
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         if self.random_cfg:
             direction_range = self.random_cfg.get(
@@ -174,7 +174,7 @@ class OutpaintingResize(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(image, np.ndarray):
             image = Image.fromarray(image.copy())
         else:
-            raise f'Unsurpport datatype{type(image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         if isinstance(target_image, Image.Image):
             target_image = target_image
@@ -183,7 +183,7 @@ class OutpaintingResize(BaseAnnotator, metaclass=ABCMeta):
         elif isinstance(target_image, np.ndarray):
             target_image = Image.fromarray(target_image.copy())
         else:
-            raise f'Unsurpport datatype{type(target_image)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+            raise f'Unsupported datatype {type(target_image)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         bbox = self.get_box(np.array(mask))
         if bbox is None:

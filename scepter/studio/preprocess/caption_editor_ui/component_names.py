@@ -59,7 +59,7 @@ class CreateDatasetUIName():
                 "train.csv' (which will use the image or video paths in this file); "
                 'The first line is Target:FILE, Prompt, followed by the format of each line: image path or video path, '
                 'description.'
-                'we also surpport the zip of '
+                'we also support the zip of '
                 'one level subfolder of images or videos whose format are in jpg, jpeg, png, mp4, webp. '
                 f'See the ZIP examples: {self.default_dataset_zip_str}. \n'  # noqa
                 'Addition, txt2vid data also supports batch upload of txt file list, followed by the format of '

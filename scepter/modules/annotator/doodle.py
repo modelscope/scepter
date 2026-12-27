@@ -20,7 +20,7 @@ class DoodleAnnotator(BaseAnnotator, metaclass=ABCMeta):
             self.pidinet_ins = ANNOTATORS.build(processor_cfg[0])
             self.sketch_ins = ANNOTATORS.build(processor_cfg[1])
         else:
-            raise 'Unsurpport PROCESSOR for DoodleAnnotator'
+            raise 'Unsupported PROCESSOR for DoodleAnnotator'
 
     @torch.no_grad()
     @torch.inference_mode()
@@ -31,7 +31,7 @@ class DoodleAnnotator(BaseAnnotator, metaclass=ABCMeta):
             sketch_res = self.sketch_ins(pidinet_res)
             doodle_res = sketch_res
         else:
-            raise 'Unsurpport PROCESSOR for DoodleAnnotator'
+            raise 'Unsupported PROCESSOR for DoodleAnnotator'
         return doodle_res
 
     @staticmethod

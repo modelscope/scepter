@@ -30,7 +30,7 @@ class ModelUIName():
             # Error or Warning
             self.inference_err1 = 'Inference failed, please try again.'
             self.inference_err2 = 'Test prompt is empty.'
-            self.model_err3 = "Doesn't surpport this base model"
+            self.model_err3 = "Doesn't support this base model"
             self.model_err4 = "This model maybe not finish training, because model doesn't exist."
             self.model_err5 = "Model {} doesn't exist."
             self.training_warn1 = 'No log message util now.'

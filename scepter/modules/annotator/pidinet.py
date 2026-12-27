@@ -902,7 +902,7 @@ class PiDiAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif len(image.shape) == 4:
                 image = rearrange(image, 'b h w c -> b c h w')
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         elif isinstance(image, np.ndarray):
             image = torch.from_numpy(image.copy()).float()
             if len(image.shape) == 3:
@@ -910,9 +910,9 @@ class PiDiAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif len(image.shape) == 4:
                 image = rearrange(image, 'b h w c -> b c h w')
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         else:
-            raise "Unsurpport input image's type"
+            raise "Unsupported input image's type"
         image = image.float().div(255)
         image = image.to(we.device_id)
         edge = self.model(image)

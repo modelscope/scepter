@@ -64,7 +64,7 @@ class SAM2DrawVideoAnnotator(BaseAnnotator, metaclass=ABCMeta):
             elif isinstance(mask, np.ndarray):
                 mask = mask.copy()
             else:
-                raise f'Unsurpport datatype{type(mask)}, only surpport np.ndarray, torch.Tensor, Pillow Image.'
+                raise f'Unsupported datatype {type(mask)}, only supports np.ndarray, torch.Tensor, Pillow Image.'
 
         if task_type == 'mask_point':
             if len(mask.shape) == 3:

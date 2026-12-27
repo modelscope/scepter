@@ -107,7 +107,7 @@ class LatentDiffusionSolver(BaseSolver):
             'value':
             False,
             'description':
-            'Use amp to surpport mix precision or not, default is False.',
+            'Use amp to support mix precision or not, default is False.',
         },
         'DTYPE': {
             'value': 'float32',

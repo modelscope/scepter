@@ -127,7 +127,7 @@ SOLVER:
   NAME: LatentDiffusionSolver
   # MAX_STEPS DESCRIPTION: The total steps for training. TYPE: int default: 100000
   MAX_STEPS: 2000
-  # USE_AMP DESCRIPTION: Use amp to surpport mix precision or not, default is False. TYPE: bool default: False
+  # USE_AMP DESCRIPTION: Use amp to support mix precision or not, default is False. TYPE: bool default: False
   USE_AMP: False
   # DTYPE DESCRIPTION: The precision for training. TYPE: str default: 'float32'
   DTYPE: float16

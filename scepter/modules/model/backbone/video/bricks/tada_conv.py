@@ -204,7 +204,7 @@ class TAdaConvBlockAvgPool(BaseBranch):
         },
         'EXPANISION_RATIO': {
             'value': 2,
-            'description': 'expanision ratio for this branch!'
+            'description': 'expansion ratio for this branch!'
         },
         'ROUTE_FUNC_R': {
             'value': 4,

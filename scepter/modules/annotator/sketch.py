@@ -100,20 +100,20 @@ class SketchAnnotator(BaseAnnotator, metaclass=ABCMeta):
                         image[:, :, 1], image[:, :, 2]):
                     image = image[:, :, 0]
                 else:
-                    raise "Unsurpport input image's shape and each channel is different"
+                    raise "Unsupported input image's shape and each channel is different"
             elif len(image.shape) == 4:
                 if (torch.equal(image[:, :, :, 0], image[:, :, :, 1])
                         and torch.equal(image[:, :, :, 1], image[:, :, :, 2])):
                     image = image[:, :, :, 0]
                 else:
-                    raise "Unsurpport input image's shape and each channel is different"
+                    raise "Unsupported input image's shape and each channel is different"
             if len(image.shape) == 2:
                 image = rearrange(image, 'h w -> 1 h w')
                 B, H, W = image.shape
             elif len(image.shape) == 3:
                 B, H, W = image.shape
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         elif isinstance(image, np.ndarray):
             image = image.copy()
             if len(image.shape) == 3:
@@ -122,22 +122,22 @@ class SketchAnnotator(BaseAnnotator, metaclass=ABCMeta):
                                       image[:, :, 1], image[:, :, 2]):
                     image = image[:, :, 0]
                 else:
-                    raise "Unsurpport input image's shape and each channel is different"
+                    raise "Unsupported input image's shape and each channel is different"
             elif len(image.shape) == 4:
                 if (np.array_equal(image[:, :, :, 0], image[:, :, :, 1]) and
                         np.array_equal(image[:, :, :, 1], image[:, :, :, 2])):
                     image = image[:, :, :, 0]
                 else:
-                    raise "Unsurpport input image's shape and each channel is different"
+                    raise "Unsupported input image's shape and each channel is different"
             image = torch.from_numpy(image).float()
             if len(image.shape) == 2:
                 image = rearrange(image, 'h w -> 1 1 h w')
             elif len(image.shape) == 3:
                 image = rearrange(image, 'b h w -> b 1 h w')
             else:
-                raise "Unsurpport input image's shape"
+                raise "Unsupported input image's shape"
         else:
-            raise "Unsurpport input image's type"
+            raise "Unsupported input image's type"
         image = image.float().div(255)
         image = image.to(we.device_id)
         edge = self.model(image)
